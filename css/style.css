@@ -1,0 +1,152 @@
+:root {
+    --primary: #764ba2;
+    --bg: #f0f2f5;
+    --white: #ffffff;
+    --text: #1c1e21;
+    --border: #e4e6eb;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+}
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr 320px;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Post Cards */
+.post-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    transition: background 0.2s;
+    border: 1px solid var(--border);
+}
+
+.post-card:hover {
+    background: #f9f9f9;
+}
+
+.avatar-sm {
+    width: 48px;
+    height: 48px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.post-main {
+    width: 100%;
+}
+
+.username {
+    font-weight: bold;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    max-width: 300px;
+    margin-top: 12px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: #65676b;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.action-btn.liked {
+    color: #e0245e;
+    font-weight: bold;
+}
+
+/* Composer Box */
+.composer {
+    padding: 20px;
+}
+
+.composer-top {
+    display: flex;
+    gap: 10px;
+}
+
+.composer textarea {
+    width: 100%;
+    border: none;
+    font-size: 1.2rem;
+    resize: none;
+    outline: none;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Sidebar Styles */
+.profile-cover {
+    height: 80px;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    border-radius: 12px 12px 0 0;
+    margin: -20px -20px 0 -20px;
+}
+
+.profile-info {
+    text-align: center;
+    margin-top: -30px;
+}
+
+.avatar-large {
+    width: 60px;
+    height: 60px;
+    border: 4px solid white;
+    margin: 0 auto;
+    background: var(--primary);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .main-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar-left,
+    .sidebar-right {
+        display: none;
+    }
+}
